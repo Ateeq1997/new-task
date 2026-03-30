@@ -1,0 +1,1665 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<!-- ═══ FRENCH SEO META ═══ -->
+<title>Renovartisan – Artisans Qualifiés RGE | Devis Gratuit en 24h</title>
+<meta name="description" content="Trouvez un artisan certifié RGE près de chez vous. Comparez jusqu'à 3 devis gratuits pour vos travaux de rénovation, plomberie, électricité, isolation. Réponse garantie sous 24h."/>
+<meta name="keywords" content="artisan qualifié, devis gratuit, artisan RGE, rénovation maison, plombier, électricien, isolation thermique, MaPrimeRénov, travaux maison France"/>
+<meta name="robots" content="index, follow"/>
+<meta name="author" content="Renovartisan"/>
+<link rel="canonical" href="https://www.renovartisan.fr/"/>
+
+<!-- Open Graph / Facebook -->
+<meta property="og:type" content="website"/>
+<meta property="og:url" content="https://www.renovartisan.fr/"/>
+<meta property="og:title" content="Renovartisan – Artisans Qualifiés RGE | Devis Gratuit en 24h"/>
+<meta property="og:description" content="Comparez jusqu'à 3 devis gratuits d'artisans certifiés RGE. Rénovation, plomberie, électricité — réponse garantie sous 24h partout en France."/>
+<meta property="og:image" content="https://www.renovartisan.fr/og-image.jpg"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:site_name" content="Renovartisan"/>
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image"/>
+<meta name="twitter:title" content="Renovartisan – Artisans RGE | Devis Gratuit 24h"/>
+<meta name="twitter:description" content="Trouvez un artisan certifié RGE près de chez vous. 3 devis gratuits, réponse sous 24h."/>
+
+<!-- Schema.org JSON-LD -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Renovartisan",
+  "description": "Plateforme de mise en relation entre particuliers et artisans certifiés RGE en France.",
+  "url": "https://www.renovartisan.fr",
+  "telephone": "+33123456789",
+  "email": "contact@renovartisan.fr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "12 rue de la Paix",
+    "addressLocality": "Paris",
+    "postalCode": "75001",
+    "addressCountry": "FR"
+  },
+  "areaServed": "France",
+  "serviceType": ["Rénovation", "Plomberie", "Électricité", "Isolation thermique", "Menuiserie", "Maçonnerie"],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.9",
+    "reviewCount": "2340"
+  }
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet"/>
+
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root{
+  --brand:#C8541A;
+  --brand-light:#E8743A;
+  --brand-pale:#FEF0E8;
+  --brand-dark:#A03E0E;
+  --dark:#0F1117;
+  --dark-2:#181C25;
+  --mid:#3A3F4D;
+  --muted:#6B7280;
+  --line:#E5E7EB;
+  --bg:#FFFFFF;
+  --bg-soft:#F9F8F6;
+  --cream:#F3EDE7;
+  --green:#2D6A4F;
+  --r-sm:6px;
+  --r-md:12px;
+  --r-lg:20px;
+  --r-xl:28px;
+  --r-full:999px;
+  --shadow-sm:0 1px 4px rgba(0,0,0,.07);
+  --shadow-md:0 4px 24px rgba(0,0,0,.09);
+  --shadow-lg:0 12px 48px rgba(0,0,0,.13),0 4px 16px rgba(0,0,0,.06);
+  --font-head:'DM Serif Display',serif;
+  --font-body:'DM Sans',sans-serif;
+  --nav-h:66px;
+}
+
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--bg);color:var(--dark);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:.5;transform:scale(.88)}}
+@keyframes shimmer{0%{background-position:200% center}100%{background-position:-200% center}}
+
+.reveal{opacity:0;transform:translateY(24px);transition:opacity .65s ease,transform .65s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ══ NAVBAR ══ */
+.navbar{
+  position:fixed;top:0;left:0;right:0;height:var(--nav-h);z-index:9999;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 36px;gap:24px;
+  background:rgba(255,255,255,.97);
+  backdrop-filter:blur(12px);
+  border-bottom:1px solid var(--line);
+  transition:box-shadow .3s,border-color .3s;
+}
+.navbar.scrolled{box-shadow:0 4px 28px rgba(0,0,0,.08);border-color:transparent}
+
+.nav-logo{
+  display:flex;align-items:center;gap:10px;text-decoration:none;flex-shrink:0;
+  font-family:var(--font-head);font-size:1.3rem;color:var(--dark);letter-spacing:-.01em;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:9px;
+  background:linear-gradient(140deg,var(--brand) 0%,var(--brand-light) 100%);
+  display:flex;align-items:center;justify-content:center;
+  color:#fff;font-family:var(--font-head);font-size:1rem;font-weight:400;
+  box-shadow:0 4px 12px rgba(200,84,26,.28);flex-shrink:0;
+}
+
+.nav-links{display:flex;align-items:center;gap:2px;list-style:none;flex:1;justify-content:center}
+.nav-links a{
+  font-family:var(--font-body);font-size:.875rem;font-weight:500;
+  color:var(--muted);text-decoration:none;padding:8px 15px;
+  border-radius:var(--r-full);transition:color .2s,background .2s;white-space:nowrap;
+}
+.nav-links a:hover{color:var(--dark);background:var(--bg-soft)}
+.nav-links a.active{color:var(--brand);background:var(--brand-pale)}
+
+.nav-right{display:flex;align-items:center;gap:10px;flex-shrink:0}
+
+/* Language Toggle */
+.lang-toggle{
+  display:flex;align-items:center;
+  background:var(--bg-soft);border:1.5px solid var(--line);
+  border-radius:var(--r-full);padding:3px;gap:2px;
+}
+.lang-toggle button{
+  border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.75rem;font-weight:700;letter-spacing:.06em;
+  color:var(--muted);background:transparent;padding:5px 13px;
+  border-radius:var(--r-full);transition:all .2s;line-height:1;
+}
+.lang-toggle button.active{
+  background:var(--brand);color:#fff;
+  box-shadow:0 2px 8px rgba(200,84,26,.3);
+}
+.lang-toggle button:not(.active):hover{color:var(--dark);background:rgba(0,0,0,.05)}
+
+.btn-nav{
+  display:inline-flex;align-items:center;gap:6px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.85rem;font-weight:600;
+  padding:9px 20px;border-radius:var(--r-full);text-decoration:none;
+  transition:background .2s,transform .15s,box-shadow .2s;white-space:nowrap;
+  box-shadow:0 4px 12px rgba(200,84,26,.28);
+}
+.btn-nav:hover{background:var(--brand-dark);transform:translateY(-1px);box-shadow:0 6px 18px rgba(200,84,26,.38)}
+
+.hamburger{
+  display:none;flex-direction:column;gap:5px;
+  background:none;border:none;cursor:pointer;padding:7px;border-radius:var(--r-sm);
+}
+.hamburger span{display:block;width:22px;height:2px;background:var(--dark);border-radius:4px;transition:all .28s cubic-bezier(.4,0,.2,1)}
+.hamburger.open span:nth-child(1){transform:rotate(45deg) translate(4px,4px)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:rotate(-45deg) translate(4px,-4px)}
+
+/* Mobile Drawer */
+.drawer{
+  position:fixed;top:var(--nav-h);left:0;right:0;bottom:0;background:#fff;
+  z-index:9998;padding:20px 20px 28px;display:flex;flex-direction:column;gap:6px;
+  transform:translateY(-100%);opacity:0;
+  transition:transform .32s cubic-bezier(.4,0,.2,1),opacity .28s;
+  pointer-events:none;overflow-y:auto;
+}
+.drawer.open{transform:none;opacity:1;pointer-events:all}
+.drawer a{
+  font-family:var(--font-body);font-size:1rem;font-weight:500;color:var(--mid);
+  text-decoration:none;padding:13px 14px;border-radius:var(--r-md);
+  transition:all .18s;border-left:2px solid transparent;
+}
+.drawer a:hover{color:var(--brand);background:var(--brand-pale);border-left-color:var(--brand)}
+.drawer-divider{height:1px;background:var(--line);margin:6px 0}
+.drawer-lang{display:flex;align-items:center;gap:12px;padding:10px 14px}
+.drawer-lang span{font-size:.8rem;font-weight:600;color:var(--muted)}
+.drawer-cta{
+  margin-top:10px;display:block;text-align:center;
+  background:var(--brand);color:#fff;font-family:var(--font-body);
+  font-size:.95rem;font-weight:600;padding:15px;border-radius:var(--r-lg);
+  text-decoration:none;box-shadow:0 6px 20px rgba(200,84,26,.28);
+}
+
+/* ══ HERO ══ */
+.hero{
+  min-height:100vh;padding-top:var(--nav-h);
+  display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;
+  max-width:1240px;margin:0 auto;
+  padding-left:40px;padding-right:40px;padding-bottom:80px;
+}
+
+.hero-eyebrow{
+  display:inline-flex;align-items:center;gap:7px;
+  background:var(--brand-pale);border:1px solid rgba(200,84,26,.18);
+  color:var(--brand);font-size:.72rem;font-weight:700;letter-spacing:.1em;
+  text-transform:uppercase;padding:6px 14px;border-radius:var(--r-full);
+  margin-bottom:18px;animation:fadeUp .55s ease both;
+}
+.hero-eyebrow::before{content:'';width:5px;height:5px;border-radius:50%;background:var(--brand);animation:pulse 2s infinite}
+
+.hero-title{
+  font-family:var(--font-head);
+  font-size:clamp(2.6rem,4.8vw,4.2rem);
+  font-weight:400;line-height:1.06;letter-spacing:-.01em;
+  color:var(--dark);margin-bottom:18px;
+  animation:fadeUp .55s .08s ease both;
+}
+.hero-title em{font-style:italic;color:var(--brand)}
+.hero-title .underline{
+  position:relative;display:inline-block;
+}
+.hero-title .underline::after{
+  content:'';position:absolute;bottom:-3px;left:0;right:0;
+  height:3px;border-radius:2px;
+  background:linear-gradient(90deg,var(--brand),var(--brand-light));opacity:.4;
+}
+
+.hero-sub{
+  font-size:1.02rem;color:var(--muted);font-weight:400;line-height:1.75;
+  max-width:460px;margin-bottom:32px;animation:fadeUp .55s .15s ease both;
+}
+
+/* Hero search */
+.hero-bar{
+  display:flex;align-items:stretch;background:#fff;
+  border:1.5px solid var(--line);border-radius:var(--r-full);overflow:hidden;
+  box-shadow:var(--shadow-lg);max-width:510px;margin-bottom:22px;
+  animation:fadeUp .55s .22s ease both;transition:border-color .2s,box-shadow .2s;
+}
+.hero-bar:focus-within{border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,84,26,.1),var(--shadow-lg)}
+.hero-bar select,.hero-bar input{
+  border:none;outline:none;font-family:var(--font-body);
+  font-size:.875rem;font-weight:400;color:var(--dark);background:transparent;padding:15px 18px;
+}
+.hero-bar select{flex:1.2;border-right:1.5px solid var(--line);cursor:pointer;min-width:0}
+.hero-bar input{flex:.9;min-width:0}
+.hero-bar button{
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.875rem;font-weight:600;
+  padding:0 26px;white-space:nowrap;transition:background .2s;
+  display:flex;align-items:center;gap:7px;flex-shrink:0;
+}
+.hero-bar button:hover{background:var(--brand-dark)}
+
+.trust-row{
+  display:flex;align-items:center;flex-wrap:wrap;gap:8px;
+  animation:fadeUp .55s .3s ease both;
+}
+.trust-pill{
+  display:inline-flex;align-items:center;gap:5px;
+  background:var(--bg-soft);border:1px solid var(--line);
+  color:var(--mid);font-size:.76rem;font-weight:500;
+  padding:5px 12px;border-radius:var(--r-full);
+}
+.trust-pill .dot{width:6px;height:6px;border-radius:50%;background:var(--green);flex-shrink:0}
+
+/* Hero Visual */
+.hero-vis{position:relative;animation:fadeIn .8s .25s ease both}
+.vis-card{
+  background:var(--dark-2);border-radius:24px;padding:32px;color:#fff;
+  position:relative;overflow:hidden;animation:float 5s ease-in-out infinite;
+}
+.vis-card::before{
+  content:'';position:absolute;top:-70px;right:-70px;width:220px;height:220px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,84,26,.18),transparent 70%);
+}
+.vis-badge{
+  display:inline-flex;align-items:center;gap:5px;
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);
+  color:rgba(255,255,255,.65);font-size:.68rem;font-weight:600;letter-spacing:.08em;
+  text-transform:uppercase;padding:5px 13px;border-radius:var(--r-full);margin-bottom:16px;
+}
+.vis-title{
+  font-family:var(--font-head);font-size:1.45rem;font-weight:400;
+  line-height:1.22;margin-bottom:26px;font-style:italic;
+}
+.vis-steps{display:flex;flex-direction:column;gap:14px;position:relative;z-index:1}
+.vis-step{display:flex;align-items:flex-start;gap:13px}
+.step-dot{
+  width:32px;height:32px;min-width:32px;border-radius:50%;
+  background:var(--brand);display:flex;align-items:center;justify-content:center;
+  font-size:.78rem;font-weight:700;color:#fff;
+  box-shadow:0 3px 10px rgba(200,84,26,.32);
+}
+.step-body{font-size:.86rem;line-height:1.5}
+.step-body strong{display:block;color:#fff;font-weight:600;margin-bottom:2px}
+.step-body span{color:rgba(255,255,255,.48);font-weight:400}
+
+.float-card{
+  position:absolute;background:#fff;border-radius:16px;padding:13px 16px;
+  box-shadow:var(--shadow-lg);border:1px solid var(--line);
+}
+.fc1{top:-16px;right:-14px;display:flex;align-items:center;gap:11px;animation:float 4s .7s ease-in-out infinite}
+.fc2{bottom:-14px;left:-14px;animation:float 4.5s 1.4s ease-in-out infinite}
+.fc-icon{
+  width:38px;height:38px;border-radius:9px;background:var(--brand-pale);
+  display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;
+}
+.fc-label strong{display:block;font-size:.95rem;font-weight:700;color:var(--dark)}
+.fc-label span{font-size:.72rem;color:var(--muted);font-weight:400}
+.fc-stars{color:#F59E0B;font-size:.78rem;letter-spacing:1px;margin-bottom:2px}
+.fc-score{font-size:.78rem;font-weight:600;color:var(--dark)}
+
+/* ══ STATS ══ */
+.stats{background:var(--dark-2);padding:52px 40px}
+.stats-grid{
+  max-width:1240px;margin:0 auto;
+  display:grid;grid-template-columns:repeat(4,1fr);gap:0;
+}
+.stat{text-align:center;padding:18px;position:relative}
+.stat+.stat::before{
+  content:'';position:absolute;left:0;top:18%;bottom:18%;
+  width:1px;background:rgba(255,255,255,.08);
+}
+.stat-n{
+  font-family:var(--font-head);font-size:2.7rem;font-weight:400;
+  color:var(--brand-light);letter-spacing:-.02em;line-height:1;margin-bottom:7px;
+}
+.stat-l{font-size:.8rem;color:rgba(255,255,255,.42);font-weight:400}
+
+/* ══ SHARED ══ */
+.section-wrap{max-width:1240px;margin:0 auto}
+.section-head{text-align:center;margin-bottom:52px}
+.eyebrow{
+  display:inline-block;font-size:.7rem;font-weight:700;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--brand);margin-bottom:12px;
+}
+.section-title{
+  font-family:var(--font-head);font-size:clamp(2rem,3.6vw,3rem);
+  font-weight:400;letter-spacing:-.01em;color:var(--dark);
+  line-height:1.12;margin-bottom:12px;
+}
+.section-sub{
+  font-size:.97rem;color:var(--muted);font-weight:400;
+  max-width:480px;margin:0 auto;line-height:1.72;
+}
+
+/* ══ SERVICES ══ */
+.services-section{padding:92px 40px}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.service-card{
+  background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-lg);
+  padding:28px 24px;transition:transform .22s,box-shadow .22s,border-color .22s;
+  cursor:pointer;position:relative;overflow:hidden;
+}
+.service-card::before{
+  content:'';position:absolute;inset:0;
+  background:linear-gradient(135deg,rgba(200,84,26,.04) 0%,transparent 55%);
+  opacity:0;transition:opacity .28s;
+}
+.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-lg);border-color:rgba(200,84,26,.25)}
+.service-card:hover::before{opacity:1}
+.svc-icon{
+  width:50px;height:50px;border-radius:12px;background:var(--brand-pale);
+  display:flex;align-items:center;justify-content:center;
+  font-size:1.4rem;margin-bottom:16px;transition:transform .22s;
+}
+.service-card:hover .svc-icon{transform:scale(1.08) rotate(-3deg)}
+.svc-name{font-family:var(--font-body);font-size:1rem;font-weight:600;color:var(--dark);margin-bottom:9px}
+.svc-desc{font-size:.845rem;color:var(--muted);line-height:1.68;font-weight:400}
+.svc-link{
+  display:inline-flex;align-items:center;gap:5px;margin-top:16px;
+  font-size:.8rem;font-weight:600;color:var(--brand);
+  background:none;border:none;cursor:pointer;padding:0;
+  font-family:var(--font-body);transition:gap .18s,color .18s;
+}
+.svc-link:hover{gap:9px;color:var(--brand-dark)}
+
+/* ══ HOW IT WORKS ══ */
+.how-section{
+  background:linear-gradient(148deg,var(--dark-2) 0%,var(--dark) 100%);
+  padding:92px 40px;position:relative;overflow:hidden;
+}
+.how-section::before{
+  content:'';position:absolute;top:-100px;right:-100px;width:500px;height:500px;border-radius:50%;
+  background:radial-gradient(circle,rgba(200,84,26,.09) 0%,transparent 70%);pointer-events:none;
+}
+.how-section .section-title{color:#fff}
+.how-section .section-sub{color:rgba(255,255,255,.45)}
+.how-section .eyebrow{color:var(--brand-light)}
+.how-grid{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:56px;position:relative;
+}
+.how-grid::before{
+  content:'';position:absolute;top:26px;left:13%;right:13%;height:1px;
+  background:linear-gradient(90deg,transparent,rgba(200,84,26,.35) 20%,rgba(200,84,26,.35) 80%,transparent);
+  z-index:0;
+}
+.how-step{text-align:center;position:relative;z-index:1}
+.how-num{
+  width:54px;height:54px;border-radius:50%;background:var(--brand);color:#fff;
+  font-family:var(--font-head);font-size:1.4rem;font-weight:400;font-style:italic;
+  display:flex;align-items:center;justify-content:center;
+  margin:0 auto 18px;box-shadow:0 0 0 9px rgba(200,84,26,.1);
+  transition:transform .2s;
+}
+.how-step:hover .how-num{transform:scale(1.07)}
+.how-step-title{font-family:var(--font-body);font-size:.95rem;font-weight:600;color:#fff;margin-bottom:9px}
+.how-step-desc{font-size:.82rem;color:rgba(255,255,255,.44);line-height:1.72;font-weight:400}
+
+/* ══ TESTIMONIALS ══ */
+.testi-section{padding:92px 40px;background:var(--cream)}
+.testi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:50px}
+.testi-card{
+  background:#fff;border-radius:var(--r-lg);padding:28px;
+  box-shadow:var(--shadow-sm);border:1.5px solid var(--line);
+  transition:transform .22s,box-shadow .22s;
+}
+.testi-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.t-stars{color:#F59E0B;font-size:.88rem;letter-spacing:2px;margin-bottom:12px}
+.t-text{
+  font-size:.9rem;color:var(--mid);line-height:1.78;font-weight:400;
+  margin-bottom:20px;font-style:italic;
+}
+.t-text::before{
+  content:'\201C';font-family:var(--font-head);font-size:2.2rem;
+  color:var(--brand);line-height:0;vertical-align:-.6rem;margin-right:3px;font-style:italic;
+}
+.t-author{display:flex;align-items:center;gap:11px}
+.t-av{
+  width:42px;height:42px;border-radius:50%;
+  font-family:var(--font-body);font-size:.82rem;font-weight:700;
+  color:#fff;display:flex;align-items:center;justify-content:center;flex-shrink:0;
+}
+.t-info strong{display:block;font-weight:600;font-size:.875rem;color:var(--dark)}
+.t-info span{font-size:.75rem;color:var(--muted)}
+
+/* ══ LEAD FORM ══ */
+.form-section{
+  padding:92px 40px;max-width:1240px;margin:0 auto;
+  display:grid;grid-template-columns:1fr 1fr;gap:68px;align-items:center;
+}
+.fl-eyebrow{font-size:.7rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:12px}
+.fl-title{
+  font-family:var(--font-head);font-size:clamp(1.8rem,3.2vw,2.6rem);
+  font-weight:400;letter-spacing:-.01em;color:var(--dark);line-height:1.15;margin-bottom:16px;
+}
+.fl-desc{font-size:.94rem;color:var(--muted);line-height:1.72;margin-bottom:30px}
+.fl-items{display:flex;flex-direction:column;gap:14px}
+.fl-item{display:flex;align-items:center;gap:12px;font-size:.86rem;color:var(--mid)}
+.fl-ic{
+  width:34px;height:34px;min-width:34px;border-radius:50%;
+  background:var(--brand-pale);color:var(--brand);font-size:.95rem;
+  display:flex;align-items:center;justify-content:center;
+}
+.form-card{
+  background:#fff;border:1.5px solid var(--line);border-radius:var(--r-xl);
+  padding:38px;box-shadow:var(--shadow-lg);
+}
+.form-card-title{font-family:var(--font-body);font-size:1.1rem;font-weight:700;color:var(--dark);margin-bottom:3px}
+.form-card-sub{font-size:.78rem;color:var(--muted);margin-bottom:24px}
+.form-grid{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.fg{display:flex;flex-direction:column;gap:5px}
+.fg.span2{grid-column:1/-1}
+.fg label{font-size:.75rem;font-weight:600;color:var(--dark);letter-spacing:.02em}
+.fg input,.fg select,.fg textarea{
+  width:100%;padding:11px 15px;border:1.5px solid var(--line);border-radius:var(--r-md);
+  font-family:var(--font-body);font-size:.86rem;color:var(--dark);background:var(--bg-soft);
+  outline:none;transition:border-color .18s,box-shadow .18s,background .18s;
+}
+.fg input:focus,.fg select:focus,.fg textarea:focus{
+  border-color:var(--brand);box-shadow:0 0 0 3px rgba(200,84,26,.1);background:#fff;
+}
+.fg input::placeholder,.fg textarea::placeholder{color:#B8B4AF}
+.fg input.err,.fg select.err,.fg textarea.err{border-color:#EF4444;box-shadow:0 0 0 3px rgba(239,68,68,.09)}
+.btn-submit{
+  width:100%;margin-top:7px;padding:15px;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.97rem;font-weight:600;border-radius:var(--r-lg);
+  transition:background .18s,transform .14s,box-shadow .18s;
+  box-shadow:0 5px 18px rgba(200,84,26,.28);
+}
+.btn-submit:hover{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 9px 26px rgba(200,84,26,.38)}
+.form-legal{font-size:.7rem;color:#B0ADA8;text-align:center;margin-top:13px;line-height:1.6}
+
+/* ══ PARTNERS ══ */
+.partners-strip{padding:38px 40px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.partners-inner{
+  max-width:1240px;margin:0 auto;
+  display:flex;align-items:center;gap:36px;flex-wrap:wrap;justify-content:center;
+}
+.p-label{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.p-badge{
+  font-family:var(--font-body);font-size:.84rem;font-weight:600;
+  color:rgba(17,19,24,.25);padding:7px 17px;border-radius:var(--r-full);
+  border:1.5px solid var(--line);transition:color .18s,border-color .18s;cursor:default;
+}
+.p-badge:hover{color:var(--brand);border-color:rgba(200,84,26,.28)}
+
+/* ══ FAQ ══ */
+.faq-section{padding:76px 40px;background:var(--cream)}
+.faq-wrap{max-width:720px;margin:0 auto}
+.faq-item{border-bottom:1px solid rgba(0,0,0,.07)}
+.faq-q{
+  display:flex;justify-content:space-between;align-items:center;
+  padding:20px 0;cursor:pointer;
+  font-family:var(--font-body);font-size:.94rem;font-weight:500;
+  color:var(--dark);gap:14px;user-select:none;
+}
+.faq-ico{
+  width:28px;height:28px;min-width:28px;border-radius:50%;
+  background:var(--line);display:flex;align-items:center;justify-content:center;
+  font-size:.78rem;color:var(--mid);transition:transform .28s,background .18s,color .18s;
+}
+.faq-item.open .faq-ico{transform:rotate(45deg);background:var(--brand);color:#fff}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease}
+.faq-a-inner{padding:0 0 18px;font-size:.88rem;color:var(--muted);line-height:1.78;font-weight:400}
+.faq-item.open .faq-a{max-height:280px}
+
+/* ══ FOOTER ══ */
+footer{background:var(--dark);padding:60px 40px 30px}
+.footer-grid{
+  max-width:1240px;margin:0 auto;
+  display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:44px;
+  padding-bottom:44px;border-bottom:1px solid rgba(255,255,255,.07);
+}
+.f-logo{
+  font-family:var(--font-head);font-size:1.3rem;color:#fff;text-decoration:none;
+  display:inline-flex;align-items:center;gap:10px;margin-bottom:13px;
+}
+.f-tagline{font-size:.83rem;color:rgba(255,255,255,.38);line-height:1.68;max-width:250px}
+.f-col-title{font-size:.72rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.35);margin-bottom:14px}
+.f-links{list-style:none;display:flex;flex-direction:column;gap:9px}
+.f-links a{
+  font-size:.845rem;color:rgba(255,255,255,.5);text-decoration:none;font-weight:400;
+  transition:color .18s;cursor:pointer;
+}
+.f-links a:hover{color:var(--brand-light)}
+.footer-bottom{
+  max-width:1240px;margin:0 auto;padding-top:22px;
+  display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;
+}
+.f-copy{font-size:.75rem;color:rgba(255,255,255,.25)}
+.f-legal{display:flex;gap:18px;flex-wrap:wrap}
+.f-legal a{font-size:.75rem;color:rgba(255,255,255,.25);text-decoration:none;transition:color .18s;cursor:pointer}
+.f-legal a:hover{color:rgba(255,255,255,.55)}
+
+/* ══ STICKY BAR ══ */
+.sticky-bar{
+  position:fixed;bottom:0;left:0;right:0;background:var(--dark-2);
+  border-top:1px solid rgba(255,255,255,.07);padding:13px 30px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
+  z-index:9000;transform:translateY(100%);
+  transition:transform .32s cubic-bezier(.4,0,.2,1);
+  box-shadow:0 -8px 36px rgba(0,0,0,.18);
+}
+.sticky-bar.show{transform:none}
+.sticky-bar p{font-size:.85rem;color:rgba(255,255,255,.65)}
+.sticky-bar strong{color:#fff;font-weight:600}
+.sticky-btn{
+  background:var(--brand);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.845rem;font-weight:600;
+  padding:11px 22px;border-radius:var(--r-full);white-space:nowrap;flex-shrink:0;
+  transition:background .18s;
+}
+.sticky-btn:hover{background:var(--brand-dark)}
+
+/* ══ BACK TO TOP ══ */
+.btt{
+  position:fixed;bottom:88px;right:22px;width:44px;height:44px;border-radius:50%;
+  background:var(--dark-2);color:#fff;border:1px solid rgba(255,255,255,.1);
+  font-size:1rem;cursor:pointer;display:flex;align-items:center;justify-content:center;
+  z-index:8999;opacity:0;transform:translateY(14px);
+  transition:opacity .28s,transform .28s,background .18s;box-shadow:var(--shadow-md);
+}
+.btt.show{opacity:1;transform:none}
+.btt:hover{background:var(--brand);border-color:transparent}
+
+/* ══ MODALS ══ */
+.overlay{
+  position:fixed;inset:0;background:rgba(0,0,0,.6);backdrop-filter:blur(8px);
+  z-index:99999;display:none;align-items:center;justify-content:center;padding:20px;
+}
+.overlay.open{display:flex}
+.modal{
+  background:#fff;border-radius:var(--r-xl);padding:44px 38px;max-width:420px;width:100%;
+  text-align:center;animation:fadeUp .3s ease both;box-shadow:var(--shadow-lg);
+}
+.modal-ico{
+  width:68px;height:68px;border-radius:50%;
+  background:linear-gradient(135deg,#2D6A4F,#52B788);color:#fff;font-size:1.7rem;
+  display:flex;align-items:center;justify-content:center;margin:0 auto 20px;
+}
+.modal-title{font-family:var(--font-head);font-size:1.7rem;font-weight:400;color:var(--dark);margin-bottom:11px}
+.modal-text{font-size:.9rem;color:var(--muted);line-height:1.65;margin-bottom:26px}
+.modal-close{
+  background:var(--dark);color:#fff;border:none;cursor:pointer;
+  font-family:var(--font-body);font-size:.875rem;font-weight:600;
+  padding:13px 34px;border-radius:var(--r-lg);transition:background .18s;
+}
+.modal-close:hover{background:var(--brand)}
+
+/* ══ RESPONSIVE ══ */
+@media(max-width:1100px){
+  .hero{grid-template-columns:1fr;padding-top:calc(var(--nav-h)+28px)}
+  .hero-vis{max-width:520px;margin:0 auto;width:100%}
+  .services-grid{grid-template-columns:repeat(2,1fr)}
+  .how-grid{grid-template-columns:repeat(2,1fr)}
+  .how-grid::before{display:none}
+  .testi-grid{grid-template-columns:repeat(2,1fr)}
+  .form-section{grid-template-columns:1fr;gap:44px}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:32px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat+.stat::before{display:none}
+}
+@media(max-width:860px){
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  .btn-nav{display:none}
+}
+@media(max-width:640px){
+  .navbar{padding:0 16px}
+  .hero{padding-left:18px;padding-right:18px;padding-bottom:56px}
+  .hero-bar{flex-direction:column;border-radius:var(--r-lg);padding:5px;gap:5px}
+  .hero-bar select,.hero-bar input{border:1.5px solid var(--line)!important;border-radius:var(--r-md)!important;background:#fff!important}
+  .hero-bar button{border-radius:var(--r-md);padding:13px;width:100%;justify-content:center}
+  .float-card{display:none}
+  .services-section,.how-section,.testi-section,.faq-section{padding:56px 18px}
+  .form-section{padding:56px 18px}
+  .services-grid,.how-grid,.testi-grid{grid-template-columns:1fr}
+  .form-grid{grid-template-columns:1fr}
+  .form-card{padding:22px 16px}
+  .footer-grid{grid-template-columns:1fr;gap:26px}
+  .footer-bottom{flex-direction:column;text-align:center}
+  .f-legal{justify-content:center}
+  footer{padding:40px 18px 22px}
+  .stats,.partners-strip{padding:36px 18px}
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .sticky-bar{flex-direction:column;text-align:center;padding:14px 18px}
+  .modal{padding:32px 20px}
+}
+@media(max-width:400px){
+  .stats-grid{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar" role="navigation" aria-label="Navigation principale">
+  <a href="#" class="nav-logo" onclick="scrollTop(event)" aria-label="Renovartisan - Accueil">
+    <div class="logo-mark">R</div>
+    Renovartisan
+  </a>
+
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#services" data-i18n="nav.services">Nos Services</a></li>
+    <li><a href="#how" data-i18n="nav.how">Comment ça marche</a></li>
+    <li><a href="#avis" data-i18n="nav.reviews">Avis Clients</a></li>
+    <li><a href="#faq" data-i18n="nav.faq">FAQ</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <div class="lang-toggle" role="group" aria-label="Sélection de langue">
+      <button id="btn-fr" class="active" onclick="setLang('fr')" aria-label="Français" aria-pressed="true">FR</button>
+      <button id="btn-en" onclick="setLang('en')" aria-label="English" aria-pressed="false">EN</button>
+    </div>
+    <a href="#devis" class="btn-nav" data-i18n="nav.cta">Devis Gratuit →</a>
+    <button class="hamburger" id="hamburger" onclick="toggleDrawer()" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE DRAWER -->
+<div class="drawer" id="drawer" role="dialog" aria-label="Menu mobile">
+  <a href="#services" onclick="closeDrawer()" data-i18n="nav.services">Nos Services</a>
+  <a href="#how" onclick="closeDrawer()" data-i18n="nav.how">Comment ça marche</a>
+  <a href="#avis" onclick="closeDrawer()" data-i18n="nav.reviews">Avis Clients</a>
+  <a href="#faq" onclick="closeDrawer()" data-i18n="nav.faq">FAQ</a>
+  <div class="drawer-divider"></div>
+  <div class="drawer-lang">
+    <span data-i18n="nav.lang">Langue :</span>
+    <div class="lang-toggle">
+      <button id="mbtn-fr" class="active" onclick="setLang('fr')">FR</button>
+      <button id="mbtn-en" onclick="setLang('en')">EN</button>
+    </div>
+  </div>
+  <a href="#devis" class="drawer-cta" onclick="closeDrawer()" data-i18n="nav.cta">Devis Gratuit →</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-label="Section principale">
+  <div class="hero-content">
+    <div class="hero-eyebrow" data-i18n="hero.eyebrow">Service disponible en France</div>
+
+    <h1 class="hero-title" id="heroTitle">
+      Trouvez un artisan<br/>
+      <em class="underline" data-i18n="hero.title.em">qualifié</em> <span data-i18n="hero.title.rest">près de chez vous</span>
+    </h1>
+
+    <p class="hero-sub" data-i18n-html="hero.sub">
+      Comparez jusqu'à <strong>3 devis gratuits</strong> d'artisans certifiés RGE.
+      Rénovation, plomberie, électricité — réponse garantie sous 24h.
+    </p>
+
+    <form class="hero-bar" onsubmit="handleQuickForm(event)" role="search" aria-label="Recherche rapide d'artisan">
+      <select aria-label="Type de travaux" id="heroSelect">
+        <option value="" data-i18n="hero.form.type">Type de travaux</option>
+        <option data-i18n="sv.renovation">Rénovation complète</option>
+        <option data-i18n="sv.plumbing">Plomberie & Chauffage</option>
+        <option data-i18n="sv.electric">Électricité</option>
+        <option data-i18n="sv.isolation">Isolation thermique</option>
+        <option data-i18n="sv.paint">Peinture & Revêtements</option>
+        <option data-i18n="sv.carpentry">Menuiserie & Fenêtres</option>
+        <option data-i18n="sv.masonry">Maçonnerie & Toiture</option>
+      </select>
+      <input type="text" id="heroPostal" maxlength="10" aria-label="Code postal" data-i18n-placeholder="hero.form.postal" placeholder="Code postal"/>
+      <button type="submit" data-i18n="nav.cta">Devis Gratuit →</button>
+    </form>
+
+    <div class="trust-row">
+      <span class="trust-pill"><span class="dot"></span><span data-i18n="trust.free">Gratuit & sans engagement</span></span>
+      <span class="trust-pill"><span class="dot"></span><span data-i18n="trust.rge">Certifiés RGE</span></span>
+      <span class="trust-pill"><span class="dot"></span><span data-i18n="trust.fast">Réponse sous 24h</span></span>
+    </div>
+  </div>
+
+  <div class="hero-vis">
+    <div style="position:relative;padding:22px 26px 22px 22px">
+      <div class="vis-card">
+        <div class="vis-badge">✦ <span data-i18n="hero.card.badge">Comment ça marche</span></div>
+        <h2 class="vis-title" data-i18n-html="hero.card.title"><em>3 étapes pour<br/>votre devis gratuit</em></h2>
+        <div class="vis-steps">
+          <div class="vis-step">
+            <div class="step-dot">1</div>
+            <div class="step-body">
+              <strong data-i18n="hero.s1.t">Décrivez vos travaux</strong>
+              <span data-i18n="hero.s1.d">Type de projet & localisation</span>
+            </div>
+          </div>
+          <div class="vis-step">
+            <div class="step-dot">2</div>
+            <div class="step-body">
+              <strong data-i18n="hero.s2.t">Recevez 3 devis</strong>
+              <span data-i18n="hero.s2.d">D'artisans qualifiés près de chez vous</span>
+            </div>
+          </div>
+          <div class="vis-step">
+            <div class="step-dot">3</div>
+            <div class="step-body">
+              <strong data-i18n="hero.s3.t">Choisissez & lancez</strong>
+              <span data-i18n="hero.s3.d">Sans obligation, 100% gratuit</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card fc1">
+        <div class="fc-icon">🏅</div>
+        <div class="fc-label">
+          <strong>12 400+</strong>
+          <span data-i18n="hero.fc1">artisans certifiés</span>
+        </div>
+      </div>
+      <div class="float-card fc2">
+        <div class="fc-stars">★★★★★</div>
+        <div class="fc-score">4.9/5 · <span data-i18n="hero.fc2">2 340 avis</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<section class="stats" aria-label="Chiffres clés">
+  <div class="stats-grid">
+    <div class="stat reveal"><div class="stat-n">12 400+</div><div class="stat-l" data-i18n="stats.s1">Artisans certifiés en France</div></div>
+    <div class="stat reveal"><div class="stat-n">98 000+</div><div class="stat-l" data-i18n="stats.s2">Projets réalisés avec succès</div></div>
+    <div class="stat reveal"><div class="stat-n">4.9/5</div><div class="stat-l" data-i18n="stats.s3">Note moyenne clients</div></div>
+    <div class="stat reveal"><div class="stat-n">&lt; 24h</div><div class="stat-l" data-i18n="stats.s4">Délai de réponse garanti</div></div>
+  </div>
+</section>
+
+<!-- PARTNERS -->
+<div class="partners-strip" aria-label="Certifications et partenaires">
+  <div class="partners-inner">
+    <span class="p-label" data-i18n="partners.label">Certifiés & partenaires</span>
+    <span class="p-badge">RGE</span>
+    <span class="p-badge">Qualibat</span>
+    <span class="p-badge">Qualifelec</span>
+    <span class="p-badge">MaPrimeRénov'</span>
+    <span class="p-badge">CEE</span>
+    <span class="p-badge">Éco-PTZ</span>
+  </div>
+</div>
+
+<!-- SERVICES -->
+<section class="services-section" id="services" aria-labelledby="services-title">
+  <div class="section-wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="sv.eyebrow">Nos Prestations</div>
+      <h2 class="section-title" id="services-title" data-i18n-html="sv.title">Tous vos travaux,<br/>un seul réseau d'experts</h2>
+      <p class="section-sub" data-i18n="sv.sub">Des artisans sélectionnés et vérifiés pour chaque corps de métier du bâtiment.</p>
+    </div>
+    <div class="services-grid">
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">🔧</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s1.name">Plomberie & Chauffage</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s1.desc">Réparation de fuites, remplacement de chaudière, installation de radiateurs, dépannage d'urgence. Artisans disponibles 7j/7.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">⚡</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s2.name">Électricité</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s2.desc">Mise aux normes, tableau électrique, installation de prises, éclairage. Électriciens certifiés Qualifelec pour tous vos besoins.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">🏠</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s3.name">Isolation Thermique</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s3.desc">Isolation des combles, murs, planchers. Artisans RGE pour bénéficier des aides MaPrimeRénov' et des économies d'énergie.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">🪟</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s4.name">Menuiserie & Fenêtres</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s4.desc">Remplacement de fenêtres double vitrage, portes, volets, parquet. Améliorez l'isolation acoustique et thermique de votre logement.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">🎨</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s5.name">Peinture & Revêtements</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s5.desc">Peinture intérieure et extérieure, papier peint, carrelage, parquet. Des finitions impeccables pour transformer votre intérieur.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+      <article class="service-card reveal" itemscope itemtype="https://schema.org/Service">
+        <div class="svc-icon">🧱</div>
+        <h3 class="svc-name" itemprop="name" data-i18n="sv.s6.name">Maçonnerie & Toiture</h3>
+        <p class="svc-desc" itemprop="description" data-i18n="sv.s6.desc">Extension, réfection de toiture, ravalement de façade, création d'ouvertures. Des maçons expérimentés pour les gros œuvres.</p>
+        <button class="svc-link" onclick="scrollToForm()"><span data-i18n="sv.cta">Obtenir un devis</span> →</button>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section class="how-section" id="how" aria-labelledby="how-title">
+  <div class="section-wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="how.eyebrow">Processus Simple</div>
+      <h2 class="section-title" id="how-title" data-i18n="how.title">Comment ça marche ?</h2>
+      <p class="section-sub" data-i18n="how.sub">En moins de 2 minutes, recevez des devis d'artisans qualifiés.</p>
+    </div>
+    <div class="how-grid">
+      <div class="how-step reveal">
+        <div class="how-num">1</div>
+        <h3 class="how-step-title" data-i18n="how.h1.t">Décrivez votre projet</h3>
+        <p class="how-step-desc" data-i18n="how.h1.d">Remplissez notre formulaire en 2 minutes. Type de travaux, superficie, localisation et vos coordonnées.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-num">2</div>
+        <h3 class="how-step-title" data-i18n="how.h2.t">On sélectionne les artisans</h3>
+        <p class="how-step-desc" data-i18n="how.h2.d">Notre algorithme identifie les 3 meilleurs artisans certifiés disponibles près de chez vous.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-num">3</div>
+        <h3 class="how-step-title" data-i18n="how.h3.t">Recevez vos devis sous 24h</h3>
+        <p class="how-step-desc" data-i18n="how.h3.d">Chaque artisan vous contacte directement avec un devis détaillé. Comparez en toute transparence.</p>
+      </div>
+      <div class="how-step reveal">
+        <div class="how-num">4</div>
+        <h3 class="how-step-title" data-i18n="how.h4.t">Choisissez & lancez</h3>
+        <p class="how-step-desc" data-i18n="how.h4.d">Sélectionnez l'artisan qui vous convient. Aucun frais, aucun engagement de votre part.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="testi-section" id="avis" aria-labelledby="avis-title">
+  <div class="section-wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="testi.eyebrow">Témoignages</div>
+      <h2 class="section-title" id="avis-title" data-i18n-html="testi.title">Ce que disent<br/>nos clients</h2>
+    </div>
+    <div class="testi-grid">
+      <article class="testi-card reveal" itemscope itemtype="https://schema.org/Review">
+        <div class="t-stars" aria-label="5 étoiles">★★★★★</div>
+        <p class="t-text" itemprop="reviewBody" data-i18n="testi.t1">En moins de 24h, j'ai reçu 3 devis pour ma rénovation de salle de bain. J'ai choisi le meilleur rapport qualité-prix et les travaux ont été parfaitement réalisés. Je recommande vivement !</p>
+        <div class="t-author">
+          <div class="t-av" style="background:linear-gradient(135deg,#2D6A4F,#52B788)" aria-hidden="true">SL</div>
+          <div class="t-info"><strong itemprop="author">Sophie L.</strong><span data-i18n="testi.loc1">Lyon · Rénovation salle de bain</span></div>
+        </div>
+      </article>
+      <article class="testi-card reveal" itemscope itemtype="https://schema.org/Review">
+        <div class="t-stars" aria-label="5 étoiles">★★★★★</div>
+        <p class="t-text" itemprop="reviewBody" data-i18n="testi.t2">Service impeccable. J'avais besoin d'un électricien en urgence pour mettre aux normes mon tableau. Trouvé un professionnel qualifié en quelques heures. Très satisfait du résultat.</p>
+        <div class="t-author">
+          <div class="t-av" style="background:linear-gradient(135deg,#1e3a5f,#2563eb)" aria-hidden="true">MP</div>
+          <div class="t-info"><strong itemprop="author">Marc P.</strong><span data-i18n="testi.loc2">Paris · Mise aux normes électriques</span></div>
+        </div>
+      </article>
+      <article class="testi-card reveal" itemscope itemtype="https://schema.org/Review">
+        <div class="t-stars" aria-label="5 étoiles">★★★★★</div>
+        <p class="t-text" itemprop="reviewBody" data-i18n="testi.t3">Grâce à Renovartisan, j'ai pu comparer facilement les devis pour l'isolation de mes combles. L'artisan RGE sélectionné m'a aidé à obtenir MaPrimeRénov'. Économies garanties !</p>
+        <div class="t-author">
+          <div class="t-av" style="background:linear-gradient(135deg,#7c2d12,#C8541A)" aria-hidden="true">CR</div>
+          <div class="t-info"><strong itemprop="author">Claire R.</strong><span data-i18n="testi.loc3">Bordeaux · Isolation combles perdus</span></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- LEAD FORM -->
+<section class="form-section" id="devis" aria-labelledby="devis-title">
+  <div class="reveal">
+    <div class="fl-eyebrow" data-i18n="form.eyebrow">Devis Gratuit</div>
+    <h2 class="fl-title" id="devis-title" data-i18n-html="form.title">Obtenez jusqu'à 3 devis<br/>gratuits en 2 minutes</h2>
+    <p class="fl-desc" data-i18n="form.desc">Remplissez le formulaire et recevez des offres personnalisées d'artisans certifiés disponibles dans votre région. Aucun frais, aucun engagement.</p>
+    <div class="fl-items">
+      <div class="fl-item"><div class="fl-ic">✓</div><span data-i18n-html="form.g1"><strong>100% gratuit</strong> — aucun frais caché</span></div>
+      <div class="fl-item"><div class="fl-ic">🏅</div><span data-i18n-html="form.g2"><strong>Artisans vérifiés</strong> — certifiés RGE & assurés</span></div>
+      <div class="fl-item"><div class="fl-ic">⏱</div><span data-i18n-html="form.g3"><strong>Réponse sous 24h</strong> — garantie contractuelle</span></div>
+      <div class="fl-item"><div class="fl-ic">🔒</div><span data-i18n-html="form.g4"><strong>Données protégées</strong> — conformité RGPD</span></div>
+    </div>
+  </div>
+
+  <div class="reveal">
+    <div class="form-card">
+      <h3 class="form-card-title" data-i18n="form.card_title">Votre demande de devis</h3>
+      <p class="form-card-sub" data-i18n="form.card_sub">Réponse garantie sous 24h · Gratuit & sans engagement</p>
+      <form onsubmit="handleLeadForm(event)" novalidate>
+        <div class="form-grid">
+          <div class="fg">
+            <label for="prenom" data-i18n="form.fname">Prénom *</label>
+            <input type="text" id="prenom" required autocomplete="given-name" data-i18n-placeholder="form.fname_ph" placeholder="Jean"/>
+          </div>
+          <div class="fg">
+            <label for="nom" data-i18n="form.lname">Nom *</label>
+            <input type="text" id="nom" required autocomplete="family-name" data-i18n-placeholder="form.lname_ph" placeholder="Dupont"/>
+          </div>
+          <div class="fg">
+            <label for="email" data-i18n="form.email">Email *</label>
+            <input type="email" id="email" required autocomplete="email" placeholder="jean@exemple.fr"/>
+          </div>
+          <div class="fg">
+            <label for="tel" data-i18n="form.phone">Téléphone *</label>
+            <input type="tel" id="tel" required autocomplete="tel" placeholder="06 12 34 56 78"/>
+          </div>
+          <div class="fg span2">
+            <label for="postal" data-i18n="form.postal">Code Postal *</label>
+            <input type="text" id="postal" maxlength="10" pattern="[0-9]{5}" required placeholder="75001"/>
+          </div>
+          <div class="fg span2">
+            <label for="worktype" data-i18n="form.work_type">Type de travaux *</label>
+            <select id="worktype" required>
+              <option value="" data-i18n="form.work_sel">Sélectionnez...</option>
+              <option data-i18n="sv.renovation">Rénovation complète</option>
+              <option data-i18n="sv.plumbing">Plomberie & Chauffage</option>
+              <option data-i18n="sv.electric">Électricité</option>
+              <option data-i18n="sv.isolation">Isolation thermique</option>
+              <option data-i18n="sv.paint">Peinture & Revêtements</option>
+              <option data-i18n="sv.carpentry">Menuiserie & Fenêtres</option>
+              <option data-i18n="sv.masonry">Maçonnerie & Toiture</option>
+              <option data-i18n="form.other">Autre</option>
+            </select>
+          </div>
+          <div class="fg span2">
+            <label for="desc" data-i18n="form.desc_label">Décrivez vos travaux</label>
+            <textarea id="desc" rows="3" style="resize:vertical" data-i18n-placeholder="form.desc_ph" placeholder="Ex: Rénovation salle de bain 8m², remplacement baignoire..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn-submit" data-i18n="form.submit">Recevoir mes 3 devis gratuits →</button>
+        <p class="form-legal" data-i18n="form.legal">En soumettant, vous acceptez d'être contacté par des artisans partenaires. Données protégées RGPD.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section" id="faq" aria-labelledby="faq-title">
+  <div class="faq-wrap">
+    <div class="section-head">
+      <div class="eyebrow" data-i18n="faq.eyebrow">Questions Fréquentes</div>
+      <h2 class="section-title" id="faq-title" data-i18n="faq.title">Vous avez des questions ?</h2>
+    </div>
+    <div style="margin-top:36px">
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span data-i18n="faq.q1">Est-ce vraiment gratuit ?</span><div class="faq-ico" aria-hidden="true">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a1">Oui, notre service est entièrement gratuit pour les particuliers. Nous sommes rémunérés par les artisans partenaires uniquement lorsqu'ils signent un contrat. Vous ne payez rien, à aucun moment.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span data-i18n="faq.q2">Comment vérifiez-vous les artisans ?</span><div class="faq-ico" aria-hidden="true">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a2">Chaque artisan partenaire est contrôlé sur sa certification RGE, son assurance décennale, son extrait Kbis et ses avis clients. Seuls les professionnels répondant à nos critères stricts sont acceptés sur notre réseau.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span data-i18n="faq.q3">Combien de temps faut-il pour recevoir les devis ?</span><div class="faq-ico" aria-hidden="true">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a3">Dans la grande majorité des cas, vous recevez vos premiers contacts d'artisans dans les 24 heures. Pour les projets urgents, nous avons des artisans disponibles dans les 2 à 4 heures.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span data-i18n="faq.q4">Puis-je bénéficier des aides de l'État ?</span><div class="faq-ico" aria-hidden="true">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a4">Oui. Nos artisans RGE vous permettent d'accéder à MaPrimeRénov', aux Certificats d'Économies d'Énergie (CEE) et à l'éco-prêt à taux zéro. Nos conseillers peuvent vous orienter sur les aides disponibles.</div></div>
+      </div>
+      <div class="faq-item" onclick="toggleFaq(this)">
+        <div class="faq-q"><span data-i18n="faq.q5">Suis-je obligé d'accepter les devis proposés ?</span><div class="faq-ico" aria-hidden="true">+</div></div>
+        <div class="faq-a"><div class="faq-a-inner" data-i18n="faq.a5">Absolument pas. Vous êtes libre d'accepter ou de refuser les devis reçus. Notre service est sans engagement. Vous n'avez aucune obligation d'accepter une proposition, même si vous avez soumis une demande.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer role="contentinfo">
+  <div class="footer-grid">
+    <div>
+      <a href="#" class="f-logo" onclick="scrollTop(event)">
+        <div class="logo-mark">R</div> Renovartisan
+      </a>
+      <p class="f-tagline" data-i18n="footer.tagline">La plateforme de référence pour trouver un artisan qualifié et certifié RGE partout en France.</p>
+    </div>
+    <div>
+      <p class="f-col-title" data-i18n="footer.services">Services</p>
+      <ul class="f-links">
+        <li><a onclick="goto('services')" data-i18n="sv.s1.name">Plomberie & Chauffage</a></li>
+        <li><a onclick="goto('services')" data-i18n="sv.s2.name">Électricité</a></li>
+        <li><a onclick="goto('services')" data-i18n="sv.s3.name">Isolation thermique</a></li>
+        <li><a onclick="goto('services')" data-i18n="sv.s4.name">Menuiserie & Fenêtres</a></li>
+        <li><a onclick="goto('services')" data-i18n="sv.s5.name">Peinture & Revêtements</a></li>
+        <li><a onclick="goto('services')" data-i18n="sv.s6.name">Maçonnerie & Toiture</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="f-col-title" data-i18n="footer.info">Informations</p>
+      <ul class="f-links">
+        <li><a onclick="showInfo('about')" data-i18n="footer.about">À propos</a></li>
+        <li><a onclick="goto('how')" data-i18n="nav.how">Comment ça marche</a></li>
+        <li><a onclick="showInfo('partner')" data-i18n="footer.partner">Devenir partenaire</a></li>
+        <li><a onclick="goto('faq')" data-i18n="footer.aids">Aides & subventions</a></li>
+        <li><a onclick="showInfo('blog')" data-i18n="footer.blog">Blog rénovation</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="f-col-title" data-i18n="footer.contact">Contact</p>
+      <ul class="f-links">
+        <li><a href="mailto:contact@renovartisan.fr">contact@renovartisan.fr</a></li>
+        <li><a href="tel:+33123456789">01 23 45 67 89</a></li>
+        <li><a data-i18n="footer.hours">Lun–Ven 8h–18h</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="f-copy" data-i18n="footer.copy">© 2025 Renovartisan. Tous droits réservés.</p>
+    <nav class="f-legal" aria-label="Liens légaux">
+      <a onclick="showLegal('mentions')" data-i18n="footer.l1">Mentions légales</a>
+      <a onclick="showLegal('privacy')" data-i18n="footer.l2">Politique de confidentialité</a>
+      <a onclick="showLegal('cgu')" data-i18n="footer.l3">CGU</a>
+    </nav>
+  </div>
+</footer>
+
+<!-- STICKY BAR -->
+<div class="sticky-bar" id="stickyBar" role="complementary">
+  <p><strong data-i18n="sticky.t">Prêt à démarrer votre projet ?</strong> <span data-i18n="sticky.d">Obtenez vos devis gratuits maintenant.</span></p>
+  <button class="sticky-btn" onclick="scrollToForm()" data-i18n="nav.cta">Devis Gratuit →</button>
+</div>
+
+<!-- BACK TO TOP -->
+<button class="btt" id="btt" onclick="scrollTop()" aria-label="Retour en haut de la page">↑</button>
+
+<!-- SUCCESS MODAL -->
+<div class="overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="modal-success-title" onclick="closeOverlay('successModal',event)">
+  <div class="modal">
+    <div class="modal-ico" aria-hidden="true">✓</div>
+    <h2 class="modal-title" id="modal-success-title" data-i18n="modal.title">Demande envoyée !</h2>
+    <p class="modal-text" data-i18n-html="modal.text">Votre demande a bien été enregistrée. Vous serez contacté par jusqu'à <strong>3 artisans qualifiés</strong> dans les <strong>24 heures</strong>.</p>
+    <button class="modal-close" onclick="closeModal('successModal')" data-i18n="modal.close">Parfait, merci !</button>
+  </div>
+</div>
+
+<!-- INFO MODAL -->
+<div class="overlay" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="info-modal-title" onclick="closeOverlay('infoModal',event)">
+  <div class="modal">
+    <h2 class="modal-title" id="info-modal-title" id="infoTitle"></h2>
+    <p class="modal-text" id="infoText"></p>
+    <button class="modal-close" onclick="closeModal('infoModal')" data-i18n="modal.close_gen">Fermer</button>
+  </div>
+</div>
+
+<script>
+/* ═══════════════════════════════════════
+   TRANSLATIONS
+═══════════════════════════════════════ */
+const T = {
+  fr: {
+    // Nav
+    'nav.services': 'Nos Services',
+    'nav.how': 'Comment ça marche',
+    'nav.reviews': 'Avis Clients',
+    'nav.faq': 'FAQ',
+    'nav.cta': 'Devis Gratuit →',
+    'nav.lang': 'Langue :',
+    // Hero
+    'hero.eyebrow': 'Service disponible en France',
+    'hero.title.em': 'qualifié',
+    'hero.title.rest': 'près de chez vous',
+    'hero.sub': 'Comparez jusqu\'à <strong>3 devis gratuits</strong> d\'artisans certifiés RGE. Rénovation, plomberie, électricité — réponse garantie sous 24h.',
+    'hero.form.type': 'Type de travaux',
+    'hero.form.postal': 'Code postal',
+    'hero.form.btn': 'Devis Gratuit →',
+    'trust.free': 'Gratuit & sans engagement',
+    'trust.rge': 'Certifiés RGE',
+    'trust.fast': 'Réponse sous 24h',
+    'hero.card.badge': 'Comment ça marche',
+    'hero.card.title': '<em>3 étapes pour<br/>votre devis gratuit</em>',
+    'hero.s1.t': 'Décrivez vos travaux',
+    'hero.s1.d': 'Type de projet & localisation',
+    'hero.s2.t': 'Recevez 3 devis',
+    'hero.s2.d': 'D\'artisans qualifiés près de chez vous',
+    'hero.s3.t': 'Choisissez & lancez',
+    'hero.s3.d': 'Sans obligation, 100% gratuit',
+    'hero.fc1': 'artisans certifiés',
+    'hero.fc2': '2 340 avis',
+    // Stats
+    'stats.s1': 'Artisans certifiés en France',
+    'stats.s2': 'Projets réalisés avec succès',
+    'stats.s3': 'Note moyenne clients',
+    'stats.s4': 'Délai de réponse garanti',
+    // Partners
+    'partners.label': 'Certifiés & partenaires',
+    // Services
+    'sv.eyebrow': 'Nos Prestations',
+    'sv.title': 'Tous vos travaux,<br/>un seul réseau d\'experts',
+    'sv.sub': 'Des artisans sélectionnés et vérifiés pour chaque corps de métier du bâtiment.',
+    'sv.cta': 'Obtenir un devis',
+    'sv.renovation': 'Rénovation complète',
+    'sv.plumbing': 'Plomberie & Chauffage',
+    'sv.electric': 'Électricité',
+    'sv.isolation': 'Isolation thermique',
+    'sv.paint': 'Peinture & Revêtements',
+    'sv.carpentry': 'Menuiserie & Fenêtres',
+    'sv.masonry': 'Maçonnerie & Toiture',
+    'sv.s1.name': 'Plomberie & Chauffage',
+    'sv.s1.desc': 'Réparation de fuites, remplacement de chaudière, installation de radiateurs, dépannage d\'urgence. Artisans disponibles 7j/7.',
+    'sv.s2.name': 'Électricité',
+    'sv.s2.desc': 'Mise aux normes, tableau électrique, installation de prises, éclairage. Électriciens certifiés Qualifelec pour tous vos besoins.',
+    'sv.s3.name': 'Isolation Thermique',
+    'sv.s3.desc': 'Isolation des combles, murs, planchers. Artisans RGE pour bénéficier des aides MaPrimeRénov\' et des économies d\'énergie.',
+    'sv.s4.name': 'Menuiserie & Fenêtres',
+    'sv.s4.desc': 'Remplacement de fenêtres double vitrage, portes, volets, parquet. Améliorez l\'isolation acoustique et thermique de votre logement.',
+    'sv.s5.name': 'Peinture & Revêtements',
+    'sv.s5.desc': 'Peinture intérieure et extérieure, papier peint, carrelage, parquet. Des finitions impeccables pour transformer votre intérieur.',
+    'sv.s6.name': 'Maçonnerie & Toiture',
+    'sv.s6.desc': 'Extension, réfection de toiture, ravalement de façade, création d\'ouvertures. Des maçons expérimentés pour les gros œuvres.',
+    // How
+    'how.eyebrow': 'Processus Simple',
+    'how.title': 'Comment ça marche ?',
+    'how.sub': 'En moins de 2 minutes, recevez des devis d\'artisans qualifiés.',
+    'how.h1.t': 'Décrivez votre projet',
+    'how.h1.d': 'Remplissez notre formulaire en 2 minutes. Type de travaux, superficie, localisation et vos coordonnées.',
+    'how.h2.t': 'On sélectionne les artisans',
+    'how.h2.d': 'Notre algorithme identifie les 3 meilleurs artisans certifiés disponibles près de chez vous.',
+    'how.h3.t': 'Recevez vos devis sous 24h',
+    'how.h3.d': 'Chaque artisan vous contacte directement avec un devis détaillé. Comparez en toute transparence.',
+    'how.h4.t': 'Choisissez & lancez',
+    'how.h4.d': 'Sélectionnez l\'artisan qui vous convient. Aucun frais, aucun engagement de votre part.',
+    // Testimonials
+    'testi.eyebrow': 'Témoignages',
+    'testi.title': 'Ce que disent<br/>nos clients',
+    'testi.t1': 'En moins de 24h, j\'ai reçu 3 devis pour ma rénovation de salle de bain. J\'ai choisi le meilleur rapport qualité-prix et les travaux ont été parfaitement réalisés. Je recommande vivement !',
+    'testi.loc1': 'Lyon · Rénovation salle de bain',
+    'testi.t2': 'Service impeccable. J\'avais besoin d\'un électricien en urgence pour mettre aux normes mon tableau. Trouvé un professionnel qualifié en quelques heures. Très satisfait du résultat.',
+    'testi.loc2': 'Paris · Mise aux normes électriques',
+    'testi.t3': 'Grâce à Renovartisan, j\'ai pu comparer facilement les devis pour l\'isolation de mes combles. L\'artisan RGE sélectionné m\'a aidé à obtenir MaPrimeRénov\'. Économies garanties !',
+    'testi.loc3': 'Bordeaux · Isolation combles perdus',
+    // Form
+    'form.eyebrow': 'Devis Gratuit',
+    'form.title': 'Obtenez jusqu\'à 3 devis<br/>gratuits en 2 minutes',
+    'form.desc': 'Remplissez le formulaire et recevez des offres personnalisées d\'artisans certifiés disponibles dans votre région. Aucun frais, aucun engagement.',
+    'form.g1': '<strong>100% gratuit</strong> — aucun frais caché',
+    'form.g2': '<strong>Artisans vérifiés</strong> — certifiés RGE & assurés',
+    'form.g3': '<strong>Réponse sous 24h</strong> — garantie contractuelle',
+    'form.g4': '<strong>Données protégées</strong> — conformité RGPD',
+    'form.card_title': 'Votre demande de devis',
+    'form.card_sub': 'Réponse garantie sous 24h · Gratuit & sans engagement',
+    'form.fname': 'Prénom *',
+    'form.fname_ph': 'Jean',
+    'form.lname': 'Nom *',
+    'form.lname_ph': 'Dupont',
+    'form.email': 'Email *',
+    'form.phone': 'Téléphone *',
+    'form.postal': 'Code Postal *',
+    'form.work_type': 'Type de travaux *',
+    'form.work_sel': 'Sélectionnez...',
+    'form.other': 'Autre',
+    'form.desc_label': 'Décrivez vos travaux',
+    'form.desc_ph': 'Ex: Rénovation salle de bain 8m², remplacement baignoire...',
+    'form.submit': 'Recevoir mes 3 devis gratuits →',
+    'form.legal': 'En soumettant, vous acceptez d\'être contacté par des artisans partenaires. Données protégées RGPD.',
+    // FAQ
+    'faq.eyebrow': 'Questions Fréquentes',
+    'faq.title': 'Vous avez des questions ?',
+    'faq.q1': 'Est-ce vraiment gratuit ?',
+    'faq.a1': 'Oui, notre service est entièrement gratuit pour les particuliers. Nous sommes rémunérés par les artisans partenaires uniquement lorsqu\'ils signent un contrat. Vous ne payez rien, à aucun moment.',
+    'faq.q2': 'Comment vérifiez-vous les artisans ?',
+    'faq.a2': 'Chaque artisan partenaire est contrôlé sur sa certification RGE, son assurance décennale, son extrait Kbis et ses avis clients. Seuls les professionnels répondant à nos critères stricts sont acceptés sur notre réseau.',
+    'faq.q3': 'Combien de temps faut-il pour recevoir les devis ?',
+    'faq.a3': 'Dans la grande majorité des cas, vous recevez vos premiers contacts d\'artisans dans les 24 heures. Pour les projets urgents, nous avons des artisans disponibles dans les 2 à 4 heures.',
+    'faq.q4': 'Puis-je bénéficier des aides de l\'État ?',
+    'faq.a4': 'Oui. Nos artisans RGE vous permettent d\'accéder à MaPrimeRénov\', aux Certificats d\'Économies d\'Énergie (CEE) et à l\'éco-prêt à taux zéro. Nos conseillers peuvent vous orienter sur les aides disponibles.',
+    'faq.q5': 'Suis-je obligé d\'accepter les devis proposés ?',
+    'faq.a5': 'Absolument pas. Vous êtes libre d\'accepter ou de refuser les devis reçus. Notre service est sans engagement. Vous n\'avez aucune obligation d\'accepter une proposition, même si vous avez soumis une demande.',
+    // Footer
+    'footer.tagline': 'La plateforme de référence pour trouver un artisan qualifié et certifié RGE partout en France.',
+    'footer.services': 'Services',
+    'footer.info': 'Informations',
+    'footer.contact': 'Contact',
+    'footer.about': 'À propos',
+    'footer.partner': 'Devenir partenaire',
+    'footer.aids': 'Aides & subventions',
+    'footer.blog': 'Blog rénovation',
+    'footer.hours': 'Lun–Ven 8h–18h',
+    'footer.copy': '© 2025 Renovartisan. Tous droits réservés.',
+    'footer.l1': 'Mentions légales',
+    'footer.l2': 'Politique de confidentialité',
+    'footer.l3': 'CGU',
+    // Misc
+    'sticky.t': 'Prêt à démarrer votre projet ?',
+    'sticky.d': 'Obtenez vos devis gratuits maintenant.',
+    'modal.title': 'Demande envoyée !',
+    'modal.text': 'Votre demande a bien été enregistrée. Vous serez contacté par jusqu\'à <strong>3 artisans qualifiés</strong> dans les <strong>24 heures</strong>.',
+    'modal.close': 'Parfait, merci !',
+    'modal.close_gen': 'Fermer',
+  },
+  en: {
+    // Nav
+    'nav.services': 'Our Services',
+    'nav.how': 'How It Works',
+    'nav.reviews': 'Client Reviews',
+    'nav.faq': 'FAQ',
+    'nav.cta': 'Free Quote →',
+    'nav.lang': 'Language:',
+    // Hero
+    'hero.eyebrow': 'Service available across France',
+    'hero.title.em': 'qualified',
+    'hero.title.rest': 'near you',
+    'hero.sub': 'Compare up to <strong>3 free quotes</strong> from RGE-certified craftsmen. Renovation, plumbing, electrical — guaranteed response within 24h.',
+    'hero.form.type': 'Type of work',
+    'hero.form.postal': 'Postal code',
+    'hero.form.btn': 'Free Quote →',
+    'trust.free': 'Free & no commitment',
+    'trust.rge': 'RGE Certified',
+    'trust.fast': 'Response within 24h',
+    'hero.card.badge': 'How it works',
+    'hero.card.title': '<em>3 steps to<br/>your free quote</em>',
+    'hero.s1.t': 'Describe your project',
+    'hero.s1.d': 'Project type & location',
+    'hero.s2.t': 'Receive 3 quotes',
+    'hero.s2.d': 'From qualified craftsmen near you',
+    'hero.s3.t': 'Choose & get started',
+    'hero.s3.d': 'No obligation, 100% free',
+    'hero.fc1': 'certified craftsmen',
+    'hero.fc2': '2,340 reviews',
+    // Stats
+    'stats.s1': 'Certified craftsmen in France',
+    'stats.s2': 'Successfully completed projects',
+    'stats.s3': 'Average client rating',
+    'stats.s4': 'Guaranteed response time',
+    // Partners
+    'partners.label': 'Certified & partners',
+    // Services
+    'sv.eyebrow': 'Our Services',
+    'sv.title': 'All your work,<br/>one expert network',
+    'sv.sub': 'Carefully selected and verified craftsmen for every building trade.',
+    'sv.cta': 'Get a quote',
+    'sv.renovation': 'Full renovation',
+    'sv.plumbing': 'Plumbing & Heating',
+    'sv.electric': 'Electrical',
+    'sv.isolation': 'Thermal insulation',
+    'sv.paint': 'Painting & Finishes',
+    'sv.carpentry': 'Carpentry & Windows',
+    'sv.masonry': 'Masonry & Roofing',
+    'sv.s1.name': 'Plumbing & Heating',
+    'sv.s1.desc': 'Leak repair, boiler replacement, radiator installation, emergency service. Craftsmen available 7 days a week.',
+    'sv.s2.name': 'Electrical Work',
+    'sv.s2.desc': 'Standards compliance, electrical panels, outlet installation, lighting. Qualifelec-certified electricians for all your needs.',
+    'sv.s3.name': 'Thermal Insulation',
+    'sv.s3.desc': 'Attic, wall, and floor insulation. RGE craftsmen to access MaPrimeRénov\' grants and energy savings.',
+    'sv.s4.name': 'Carpentry & Windows',
+    'sv.s4.desc': 'Double-glazed window replacement, doors, shutters, flooring. Improve your home\'s acoustic and thermal insulation.',
+    'sv.s5.name': 'Painting & Finishes',
+    'sv.s5.desc': 'Interior and exterior painting, wallpaper, tiling, flooring. Impeccable finishes to transform your interior.',
+    'sv.s6.name': 'Masonry & Roofing',
+    'sv.s6.desc': 'Extensions, roof renovation, facade resurfacing, opening creation. Experienced masons for structural work.',
+    // How
+    'how.eyebrow': 'Simple Process',
+    'how.title': 'How does it work?',
+    'how.sub': 'In less than 2 minutes, receive quotes from qualified craftsmen.',
+    'how.h1.t': 'Describe your project',
+    'how.h1.d': 'Fill in our form in 2 minutes. Type of work, area, location and your contact details.',
+    'how.h2.t': 'We select craftsmen',
+    'how.h2.d': 'Our algorithm identifies the 3 best certified craftsmen available near you.',
+    'how.h3.t': 'Receive quotes within 24h',
+    'how.h3.d': 'Each craftsman contacts you directly with a detailed quote. Compare transparently.',
+    'how.h4.t': 'Choose & get started',
+    'how.h4.d': 'Select the craftsman that suits you. No fees, no obligation on your part.',
+    // Testimonials
+    'testi.eyebrow': 'Testimonials',
+    'testi.title': 'What our<br/>clients say',
+    'testi.t1': 'Within 24 hours I received 3 quotes for my bathroom renovation. I chose the best value for money and the work was perfectly done. Highly recommended!',
+    'testi.loc1': 'Lyon · Bathroom renovation',
+    'testi.t2': 'Impeccable service. I urgently needed an electrician to bring my panel up to code. Found a qualified professional within hours. Very satisfied.',
+    'testi.loc2': 'Paris · Electrical compliance',
+    'testi.t3': 'Thanks to Renovartisan, I easily compared quotes for my attic insulation. The selected RGE craftsman helped me get MaPrimeRénov\' grants. Guaranteed savings!',
+    'testi.loc3': 'Bordeaux · Attic insulation',
+    // Form
+    'form.eyebrow': 'Free Quote',
+    'form.title': 'Get up to 3 free quotes<br/>in 2 minutes',
+    'form.desc': 'Fill in the form and receive personalized offers from certified craftsmen available in your region. No fees, no commitment.',
+    'form.g1': '<strong>100% free</strong> — no hidden fees',
+    'form.g2': '<strong>Verified craftsmen</strong> — RGE certified & insured',
+    'form.g3': '<strong>Response within 24h</strong> — contractual guarantee',
+    'form.g4': '<strong>Data protected</strong> — GDPR compliant',
+    'form.card_title': 'Your quote request',
+    'form.card_sub': 'Guaranteed response within 24h · Free & no commitment',
+    'form.fname': 'First name *',
+    'form.fname_ph': 'John',
+    'form.lname': 'Last name *',
+    'form.lname_ph': 'Smith',
+    'form.email': 'Email *',
+    'form.phone': 'Phone *',
+    'form.postal': 'Postal Code *',
+    'form.work_type': 'Type of work *',
+    'form.work_sel': 'Select...',
+    'form.other': 'Other',
+    'form.desc_label': 'Describe your project',
+    'form.desc_ph': 'Ex: 8m² bathroom renovation, bathtub replacement...',
+    'form.submit': 'Receive my 3 free quotes →',
+    'form.legal': 'By submitting, you agree to be contacted by partner craftsmen. GDPR compliant.',
+    // FAQ
+    'faq.eyebrow': 'Frequently Asked Questions',
+    'faq.title': 'Do you have questions?',
+    'faq.q1': 'Is it really free?',
+    'faq.a1': 'Yes, our service is completely free for individuals. We are paid by partner craftsmen only when they sign a contract. You pay nothing, at any time.',
+    'faq.q2': 'How do you verify craftsmen?',
+    'faq.a2': 'Each partner craftsman is checked on their RGE certification, ten-year insurance, Kbis extract and client reviews. Only professionals meeting our strict criteria are accepted on our network.',
+    'faq.q3': 'How long does it take to receive quotes?',
+    'faq.a3': 'In the vast majority of cases, you receive your first craftsman contacts within 24 hours. For urgent projects, craftsmen are available within 2 to 4 hours.',
+    'faq.q4': 'Can I benefit from government grants?',
+    'faq.a4': 'Yes. Our RGE craftsmen allow you to access MaPrimeRénov\', Energy Savings Certificates (CEE) and zero-rate eco-loans. Our advisors can guide you on available grants.',
+    'faq.q5': 'Am I obligated to accept the quotes?',
+    'faq.a5': 'Absolutely not. You are free to accept or refuse the quotes received. Our service is commitment-free. You have no obligation to accept any proposal, even after submitting a request.',
+    // Footer
+    'footer.tagline': 'The reference platform for finding a qualified RGE-certified craftsman anywhere in France.',
+    'footer.services': 'Services',
+    'footer.info': 'Information',
+    'footer.contact': 'Contact',
+    'footer.about': 'About us',
+    'footer.partner': 'Become a partner',
+    'footer.aids': 'Grants & subsidies',
+    'footer.blog': 'Renovation blog',
+    'footer.hours': 'Mon–Fri 8am–6pm',
+    'footer.copy': '© 2025 Renovartisan. All rights reserved.',
+    'footer.l1': 'Legal notices',
+    'footer.l2': 'Privacy policy',
+    'footer.l3': 'Terms of service',
+    // Misc
+    'sticky.t': 'Ready to start your project?',
+    'sticky.d': 'Get your free quotes now.',
+    'modal.title': 'Request sent!',
+    'modal.text': 'Your request has been registered. You will be contacted by up to <strong>3 qualified craftsmen</strong> within <strong>24 hours</strong>.',
+    'modal.close': 'Great, thank you!',
+    'modal.close_gen': 'Close',
+  }
+};
+
+/* ═══════════════════════════════════════
+   LANGUAGE ENGINE
+═══════════════════════════════════════ */
+let currentLang = 'fr';
+
+function setLang(lang) {
+  currentLang = lang;
+  const dict = T[lang];
+
+  // Update <html lang>
+  document.documentElement.lang = lang;
+
+  // Update SEO meta tags dynamically
+  if (lang === 'en') {
+    document.title = 'Renovartisan – Qualified RGE Craftsmen | Free Quote in 24h';
+    document.querySelector('meta[name="description"]').setAttribute('content',
+      'Find a certified RGE craftsman near you. Compare up to 3 free quotes for renovation, plumbing, electrical, insulation work. Guaranteed response within 24h.');
+  } else {
+    document.title = 'Renovartisan – Artisans Qualifiés RGE | Devis Gratuit en 24h';
+    document.querySelector('meta[name="description"]').setAttribute('content',
+      'Trouvez un artisan certifié RGE près de chez vous. Comparez jusqu\'à 3 devis gratuits pour vos travaux de rénovation, plomberie, électricité, isolation. Réponse garantie sous 24h.');
+  }
+
+  // Toggle button states — desktop
+  const btnFr = document.getElementById('btn-fr');
+  const btnEn = document.getElementById('btn-en');
+  if (btnFr && btnEn) {
+    btnFr.classList.toggle('active', lang === 'fr');
+    btnEn.classList.toggle('active', lang === 'en');
+    btnFr.setAttribute('aria-pressed', lang === 'fr');
+    btnEn.setAttribute('aria-pressed', lang === 'en');
+  }
+  // Toggle button states — mobile
+  const mbtnFr = document.getElementById('mbtn-fr');
+  const mbtnEn = document.getElementById('mbtn-en');
+  if (mbtnFr && mbtnEn) {
+    mbtnFr.classList.toggle('active', lang === 'fr');
+    mbtnEn.classList.toggle('active', lang === 'en');
+  }
+
+  // Translate: textContent
+  document.querySelectorAll('[data-i18n]').forEach(el => {
+    const key = el.getAttribute('data-i18n');
+    if (dict[key] !== undefined) el.textContent = dict[key];
+  });
+
+  // Translate: innerHTML (for keys with <strong>, <br> etc.)
+  document.querySelectorAll('[data-i18n-html]').forEach(el => {
+    const key = el.getAttribute('data-i18n-html');
+    if (dict[key] !== undefined) el.innerHTML = dict[key];
+  });
+
+  // Translate: placeholder attributes
+  document.querySelectorAll('[data-i18n-placeholder]').forEach(el => {
+    const key = el.getAttribute('data-i18n-placeholder');
+    if (dict[key] !== undefined) el.placeholder = dict[key];
+  });
+
+  // Special: hero title (split into "Trouvez un artisan [em] [rest]")
+  rebuildHeroTitle(lang);
+}
+
+function rebuildHeroTitle(lang) {
+  const h1 = document.getElementById('heroTitle');
+  if (!h1) return;
+  const dict = T[lang];
+  if (lang === 'fr') {
+    h1.innerHTML = 'Trouvez un artisan<br/><em class="underline">' + dict['hero.title.em'] + '</em> ' + dict['hero.title.rest'];
+  } else {
+    h1.innerHTML = 'Find a <em class="underline">' + dict['hero.title.em'] + '</em><br/>craftsman ' + dict['hero.title.rest'];
+  }
+}
+
+/* ═══════════════════════════════════════
+   SCROLL REVEAL
+═══════════════════════════════════════ */
+const revealObserver = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('in');
+      revealObserver.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1, rootMargin: '0px 0px -28px 0px' });
+
+document.querySelectorAll('.reveal').forEach((el, i) => {
+  el.style.transitionDelay = `${(i % 4) * 0.08}s`;
+  revealObserver.observe(el);
+});
+
+/* ═══════════════════════════════════════
+   SCROLL EVENTS
+═══════════════════════════════════════ */
+const stickyBar = document.getElementById('stickyBar');
+const formSection = document.getElementById('devis');
+const bttBtn = document.getElementById('btt');
+const navEl = document.getElementById('navbar');
+
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  navEl.classList.toggle('scrolled', y > 40);
+  const nearForm = formSection && (y + window.innerHeight > formSection.offsetTop - 80);
+  stickyBar.classList.toggle('show', y > 500 && !nearForm);
+  bttBtn.classList.toggle('show', y > 600);
+}, { passive: true });
+
+/* ═══════════════════════════════════════
+   DRAWER
+═══════════════════════════════════════ */
+function toggleDrawer() {
+  const drawer = document.getElementById('drawer');
+  const hamburger = document.getElementById('hamburger');
+  const isOpen = drawer.classList.toggle('open');
+  hamburger.classList.toggle('open', isOpen);
+  hamburger.setAttribute('aria-expanded', isOpen);
+  document.body.style.overflow = isOpen ? 'hidden' : '';
+}
+
+function closeDrawer() {
+  const drawer = document.getElementById('drawer');
+  const hamburger = document.getElementById('hamburger');
+  drawer.classList.remove('open');
+  hamburger.classList.remove('open');
+  hamburger.setAttribute('aria-expanded', 'false');
+  document.body.style.overflow = '';
+}
+
+document.addEventListener('click', e => {
+  const drawer = document.getElementById('drawer');
+  const hamburger = document.getElementById('hamburger');
+  if (drawer.classList.contains('open') && !drawer.contains(e.target) && !hamburger.contains(e.target)) {
+    closeDrawer();
+  }
+});
+
+/* ═══════════════════════════════════════
+   FORMS
+═══════════════════════════════════════ */
+function handleQuickForm(e) {
+  e.preventDefault();
+  scrollToForm();
+}
+
+function handleLeadForm(e) {
+  e.preventDefault();
+  const fields = [...e.target.querySelectorAll('[required]')];
+  let valid = true;
+  fields.forEach(f => {
+    f.classList.remove('err');
+    if (!f.value.trim()) {
+      f.classList.add('err');
+      valid = false;
+      f.addEventListener('input', () => f.classList.remove('err'), { once: true });
+    }
+  });
+  if (!valid) {
+    e.target.querySelector('.err')?.focus();
+    return;
+  }
+  document.getElementById('successModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+  e.target.reset();
+}
+
+/* ═══════════════════════════════════════
+   MODALS
+═══════════════════════════════════════ */
+function closeModal(id) {
+  document.getElementById(id).classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+function closeOverlay(id, e) {
+  if (e.target === e.currentTarget) closeModal(id);
+}
+
+const INFO = {
+  about: {
+    fr: { t: 'À propos de Renovartisan', d: 'Renovartisan est la plateforme de référence pour mettre en relation les particuliers avec des artisans qualifiés et certifiés RGE partout en France. Notre mission : simplifier la rénovation en garantissant qualité, transparence et rapidité.' },
+    en: { t: 'About Renovartisan', d: 'Renovartisan is the leading platform connecting homeowners with qualified, RGE-certified craftsmen throughout France. Our mission: simplify renovation by guaranteeing quality, transparency and speed.' }
+  },
+  partner: {
+    fr: { t: 'Devenir partenaire', d: 'Vous êtes artisan et souhaitez rejoindre notre réseau ? Envoyez votre dossier (certification RGE, assurance décennale, Kbis) à partenaires@renovartisan.fr. Notre équipe vous contactera sous 48h.' },
+    en: { t: 'Become a partner', d: 'Are you a craftsman looking to join our network? Send your application (RGE certification, ten-year insurance, Kbis) to partners@renovartisan.fr. Our team will contact you within 48 hours.' }
+  },
+  blog: {
+    fr: { t: 'Blog Rénovation', d: 'Notre blog rénovation arrive bientôt ! Conseils pratiques, guides, tendances déco et aides financières — tout pour réussir vos travaux.' },
+    en: { t: 'Renovation Blog', d: 'Our renovation blog is coming soon! Practical tips, guides, decor trends and financial assistance — everything to succeed with your renovation.' }
+  }
+};
+
+const LEGAL = {
+  mentions: {
+    fr: { t: 'Mentions légales', d: 'Renovartisan est une plateforme de mise en relation. Siège social : 12 rue de la Paix, 75001 Paris. SIREN : 123 456 789. Hébergeur : OVH SAS, Roubaix.' },
+    en: { t: 'Legal notices', d: 'Renovartisan is a matchmaking platform. Registered office: 12 rue de la Paix, 75001 Paris, France. Company number: 123 456 789. Host: OVH SAS, Roubaix.' }
+  },
+  privacy: {
+    fr: { t: 'Politique de confidentialité', d: 'Vos données personnelles sont collectées uniquement pour vous mettre en relation avec des artisans. Elles ne sont jamais vendues à des tiers. Conformément au RGPD, vous disposez d\'un droit d\'accès, de rectification et de suppression.' },
+    en: { t: 'Privacy Policy', d: 'Your personal data is collected solely for connecting you with partner craftsmen. It is never sold to third parties. You have the right to access, rectify and delete your data under GDPR.' }
+  },
+  cgu: {
+    fr: { t: 'Conditions Générales d\'Utilisation', d: 'L\'utilisation de la plateforme Renovartisan est gratuite pour les particuliers. En soumettant une demande, vous acceptez d\'être contacté par des artisans partenaires. Aucun engagement n\'est requis.' },
+    en: { t: 'Terms of Service', d: 'Use of the Renovartisan platform is free for individuals. By submitting a request, you agree to be contacted by partner craftsmen. No commitment is required.' }
+  }
+};
+
+function showInfo(key) {
+  const data = INFO[key]?.[currentLang] || INFO[key]?.fr;
+  if (!data) return;
+  document.getElementById('infoTitle').textContent = data.t;
+  document.getElementById('infoText').textContent = data.d;
+  document.getElementById('infoModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+function showLegal(key) {
+  const data = LEGAL[key]?.[currentLang] || LEGAL[key]?.fr;
+  if (!data) return;
+  document.getElementById('infoTitle').textContent = data.t;
+  document.getElementById('infoText').textContent = data.d;
+  document.getElementById('infoModal').classList.add('open');
+  document.body.style.overflow = 'hidden';
+}
+
+/* ═══════════════════════════════════════
+   FAQ
+═══════════════════════════════════════ */
+function toggleFaq(item) {
+  const isOpen = item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
+  if (!isOpen) item.classList.add('open');
+}
+
+/* ═══════════════════════════════════════
+   ACTIVE NAV LINKS
+═══════════════════════════════════════ */
+const sections = ['services', 'how', 'avis', 'devis', 'faq'];
+const navLinks = document.querySelectorAll('.nav-links a');
+
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(id => {
+    const el = document.getElementById(id);
+    if (el && window.scrollY >= el.offsetTop - 120) current = id;
+  });
+  navLinks.forEach(a => {
+    const href = a.getAttribute('href')?.replace('#', '');
+    a.classList.toggle('active', href === current);
+  });
+}, { passive: true });
+
+/* ═══════════════════════════════════════
+   HELPERS
+═══════════════════════════════════════ */
+function scrollTop(e) {
+  if (e) e.preventDefault();
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function scrollToForm() {
+  closeDrawer();
+  document.getElementById('devis').scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+function goto(id) {
+  closeDrawer();
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+}
+
+document.addEventListener('keydown', e => {
+  if (e.key === 'Escape') {
+    closeModal('successModal');
+    closeModal('infoModal');
+    closeDrawer();
+  }
+});
+
+/* ═══════════════════════════════════════
+   INIT — Default French
+═══════════════════════════════════════ */
+setLang('fr');
+</script>
+</body>
+</html>
